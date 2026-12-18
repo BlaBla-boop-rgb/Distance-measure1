@@ -80,7 +80,6 @@ public class MessScreen extends Screen {
     private EditBox feld(int x, int y) {
         EditBox box = new EditBox(this.font, x, y, 48, 18, Component.literal("Koordinate"));
         box.setMaxLength(9);
-        box.setFilter(s -> s.matches("-?\\d*"));
         this.addRenderableWidget(box);
         return box;
     }
